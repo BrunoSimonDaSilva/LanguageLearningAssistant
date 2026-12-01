@@ -15,7 +15,6 @@ function AppNavbar() {
 
         <Nav className="me-auto">
           <Nav.Link href="/">{t.home}</Nav.Link>
-          <Nav.Link href="/study">{t.study}</Nav.Link>
         </Nav>
 
         <Dropdown align="end">

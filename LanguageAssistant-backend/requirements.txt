@@ -1,9 +1,6 @@
-uvicorn
-fastapi
-pydantic
-
-load_dotenv
-
-llama_index.core
-llama_index.llms.litellm
-llama_index.embeddings.huggingface
+uvicorn==0.40.0
+fastapi==0.128.0
+pydantic==2.12.5
+python-dotenv==1.2.4
+llama-index-core==0.14.26
+llama-index-llms-litellm==0.8.0

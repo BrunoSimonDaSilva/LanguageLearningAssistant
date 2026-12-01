@@ -49,29 +49,6 @@ function App() {
                     </Card.Body>
                   </Card>
                 </Link>
-                <Link className="m-2" to="/TestGrammar" style={{ textDecoration: "none", display: "none" }}>
-                  <Card style={{ width: "18rem", cursor: "pointer" }}>
-                    <div
-                      style={{
-                        height: "180px",
-                        backgroundColor: "#3a3f45",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                      }}
-                    >
-                      <FontAwesomeIcon
-                        icon={faSignature}
-                        style={{ fontSize: "100px", color: "#adb5bd" }}
-                      />
-                    </div>
-
-                    <Card.Body>
-                      <Card.Title>{t.TestYouGrammar}</Card.Title>
-                      <Card.Text>{t.GrammarTestExplain}</Card.Text>
-                    </Card.Body>
-                  </Card>
-                </Link>
               </Col>
             }
           />
